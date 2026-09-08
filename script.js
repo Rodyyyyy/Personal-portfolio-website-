@@ -1,5 +1,27 @@
 document.addEventListener('DOMContentLoaded', () => {
 
+  /* ---- Theme toggle ---- */
+  const root = document.documentElement;
+  const themeToggle = document.getElementById('themeToggle');
+  function applyTheme(theme) {
+    root.setAttribute('data-theme', theme);
+    if (themeToggle) {
+      const icon = themeToggle.querySelector('i');
+      if (icon) icon.className = theme === 'light' ? 'fas fa-moon' : 'fas fa-sun';
+    }
+  }
+  let storedTheme = null;
+  try { storedTheme = localStorage.getItem('theme'); } catch (e) { /* ignore */ }
+  const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
+  applyTheme(storedTheme || (prefersLight ? 'light' : 'dark'));
+  if (themeToggle) {
+    themeToggle.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      try { localStorage.setItem('theme', next); } catch (e) { /* ignore */ }
+    });
+  }
+
   /* ---- Footer year ---- */
   const yearEl = document.getElementById('year');
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -55,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
   revealEls.forEach(el => revealObserver.observe(el));
 
   /* ---- Role rotator typewriter ---- */
-  const roles = ['Java', 'Machine Learning', 'Python & Data Science', 'Web Technologies'];
+  const roles = ['Machine Learning', 'Generative AI', 'Python & Data Science', 'Java Systems'];
   const rotatorEl = document.getElementById('roleRotator');
   if (rotatorEl) {
     let roleIndex = 0, charIndex = 0, deleting = false;
@@ -89,7 +111,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const nodeGroup = document.querySelector('.net-nodes');
   if (lineGroup && nodeGroup) {
     const points = [];
-    const NODE_COUNT = 22;
+    const NODE_COUNT = 30;
     for (let i = 0; i < NODE_COUNT; i++) {
       points.push({
         x: Math.random() * 800,
