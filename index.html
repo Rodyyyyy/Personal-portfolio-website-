@@ -38,6 +38,7 @@
         <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
         <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
         <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
         <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
         <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
         <li class="nav-item"><a class="nav-link" href="#activities">Activities</a></li>
@@ -90,7 +91,8 @@
       production, from preprocessing and feature engineering through evaluation and deployment. I'm also
       part of the GCI World cohort at the Matsuo-Iwasawa Lab, University of Tokyo, and I research
       ML-optimized piezoelectric-electrospun nanofiber wound dressings aimed at accelerating diabetic foot
-      ulcer healing.
+      ulcer healing. I also co-authored a controlled ablation study on interpretable tree distillation for
+      detecting unfair Terms-of-Service clauses.
     </p>
     <p>
       Alongside AI work, I build in Java and web technologies — from JavaFX desktop tools to full-stack
@@ -105,7 +107,7 @@
       <h3>B.Eng. Computer Engineering — AI Specialization · Alamein International University</h3>
       <span>2023 – 2028 (expected)</span>
       <ul>
-        <li>Year 3 student. Focus areas: Machine Learning, Computer Vision, Data Structures, Generative AI, and Operating Systems</li>
+        <li>Year 4 student. Focus areas: Machine Learning, Deep Learning, Computer Vision, Data Structures &amp; Algorithms, Generative AI, NLP, Optimization, and Neural Networks</li>
       </ul>
     </div>
     <div class="edu-item">
@@ -118,7 +120,7 @@
   </section>
 
   <section id="experience" class="section experience reveal">
-    <h2>Experience<span class="section-meta">7 roles</span></h2>
+    <h2>Experience<span class="section-meta">8 roles</span></h2>
     <div class="exp-item">
       <h3>AI Intern — National Bank of Kuwait (NBK)</h3>
       <span>Sep 2026 – Present</span>
@@ -137,11 +139,11 @@
       <h3>AI and Data Science Trainee — Matsuo-Iwasawa Lab, University of Tokyo (Remote)</h3>
       <span>Apr 2026 – Sep 2026</span>
       <ul>
-        <li>Competitively selected for the GCI World April 2026 cohort; developed advanced data science, ML, statistical analysis, and predictive modeling skills in a highly competitive international environment</li>
+        <li>Competitively selected for the GCI World April 2026 cohort; developed advanced data science, ML, statistical analysis, and predictive modeling skills; earned both the Certificate of Completion and the Certificate of Honors</li>
       </ul>
     </div>
     <div class="exp-item">
-      <h3>ML Research Student — Electrospinning Optimization</h3>
+      <h3>Medical AI Research Student — Alamein International University</h3>
       <span>Jan 2026 – Present</span>
       <ul>
         <li>Developing ML-optimized piezoelectric-electrospun nanofiber wound dressings to accelerate diabetic foot ulcer healing</li>
@@ -152,6 +154,13 @@
       <span>Nov 2025 – Jul 2026</span>
       <ul>
         <li>Applied ML models to real-world datasets, covering evaluation, feature engineering, and deployment</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <h3>Quantum Computing Intern — QWorld</h3>
+      <span>Jun 2025 – Sep 2025</span>
+      <ul>
+        <li>Completed a summer internship with QWorld, an international initiative focused on quantum computing research</li>
       </ul>
     </div>
     <div class="exp-item">
@@ -199,6 +208,11 @@
           <span class="skill-tag">LangChain</span>
           <span class="skill-tag">LlamaIndex</span>
           <span class="skill-tag">RNNs</span>
+          <span class="skill-tag">Vision Transformers</span>
+          <span class="skill-tag">LLM Fine-Tuning</span>
+          <span class="skill-tag">RAG</span>
+          <span class="skill-tag">AI Agents</span>
+          <span class="skill-tag">LangGraph</span>
         </div>
       </div>
       <div class="skill-group">
@@ -206,6 +220,8 @@
         <div class="skills-container">
           <span class="skill-tag">Git / GitHub</span>
           <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Docker</span>
+          <span class="skill-tag">ONNX</span>
           <span class="skill-tag">Linux</span>
           <span class="skill-tag">MATLAB</span>
           <span class="skill-tag">300+ LeetCode</span>
@@ -226,8 +242,25 @@
     </div>
   </section>
 
+  <section id="research" class="section research reveal">
+    <h2>Research<span class="section-meta">NLP · 2026</span></h2>
+    <article class="research-card">
+      <h3>Does Hard-Example Refitting Help Interpretable Tree Distillation? A Controlled Ablation on Unfair Terms-of-Service Detection</h3>
+      <p class="research-meta">Rodaina Mohamed, Sama Osama, Abdelrahman Mohamed · AIE241 NLP course research, Alamein International University · Fall 2026–2027</p>
+      <p>We tested the two-stage "refit" used in a Stanford CS224N project to train editable decision trees distilled from Legal-BERT. Removing it gave a simpler recipe that matched or beat the refit on UNFAIR-ToS. Diagnostics are consistent with a prior shift: the refit set over-represents positive examples and inflates scores.</p>
+      <ul class="research-stats">
+        <li><strong>+0.145</strong><span>test micro-F1, gold-label trees (95% CI 0.074–0.219)</span></li>
+        <li><strong>+0.100</strong><span>test micro-F1, hard-distilled trees (95% CI 0.036–0.168)</span></li>
+        <li><strong>0.081 → 0.025</strong><span>false-flag rate, gold-label trees</span></li>
+      </ul>
+      <p class="research-note">Gain for the original's best (gold-anchored) tree was not statistically significant. All trees remain below the linear and Legal-BERT models.</p>
+      <p class="research-role"><b>My contribution:</b> reproduced the Legal-BERT teacher and linear baseline; built the data pipeline and evaluation metrics.</p>
+      <div class="tech-tags"><span>Legal-BERT</span><span>Knowledge Distillation</span><span>Scikit-learn</span><span>Bootstrap CIs</span></div>
+    </article>
+  </section>
+
   <section id="projects" class="section projects reveal">
-    <h2>Projects<span class="section-meta">11 builds</span></h2>
+    <h2>Projects<span class="section-meta">12 builds</span></h2>
     <div class="card-grid">
 
       <a href="https://github.com/Rodyyyyy/Diabetes-Health-Indicator-" target="_blank" class="project-card">
@@ -244,7 +277,7 @@
           <h3>Sign Language Recognition System</h3>
           <i class="fas fa-arrow-up-right-from-square card-icon"></i>
         </div>
-        <p>Trained a model on 20,000+ data points to recognize sign language in real time using MediaPipe hand-landmark tracking, supporting inclusive communication for the deaf and hard-of-hearing community.</p>
+        <p>Trained a model on 50,000+ data points to recognize sign language in real time using MediaPipe hand-landmark tracking, supporting inclusive communication for the deaf and hard-of-hearing community.</p>
         <div class="tech-tags"><span>Python</span><span>MediaPipe</span><span>OpenCV</span></div>
       </a>
 
@@ -256,6 +289,14 @@
         <p>An AI-powered encryption platform combining 10 techniques with real-time security analytics and attack simulations.</p>
         <div class="tech-tags"><span>Python</span><span>Flask</span><span>OpenCV</span><span>JavaScript</span></div>
       </a>
+
+      <div class="project-card">
+        <div class="card-top">
+          <h3>Celestial — Freelance Workforce Management</h3>
+        </div>
+        <p>A multi-role platform covering the project lifecycle from proposal to payroll, with an AI-assisted planner.</p>
+        <div class="tech-tags"><span>Flask-SocketIO</span><span>Q-learning</span></div>
+      </div>
 
       <div class="project-card project-card--wip">
         <div class="card-top">
@@ -333,7 +374,7 @@
   </section>
 
   <section id="certificates" class="section certificates reveal">
-    <h2>Certificates<span class="section-meta">14 courses</span></h2>
+    <h2>Certificates<span class="section-meta">16 certificates</span></h2>
     <div class="table-wrapper">
       <table class="cert-table">
         <thead>
@@ -344,6 +385,8 @@
           </tr>
         </thead>
         <tbody>
+          <tr><td>GCI World — Certificate of Honors</td><td>2026</td><td>Matsuo-Iwasawa Lab, UTokyo</td></tr>
+          <tr><td>GCI World — Certificate of Completion</td><td>2026</td><td>Matsuo-Iwasawa Lab, UTokyo</td></tr>
           <tr><td>Ordered Data Structures</td><td>2025</td><td>Coursera (Illinois)</td></tr>
           <tr><td>Object-Oriented Programming using C</td><td>2025</td><td>Coursera</td></tr>
           <tr><td>Programming for Everybody — Python</td><td>2025</td><td>Coursera (Michigan)</td></tr>
@@ -371,6 +414,12 @@
         <h3>Head of HR — QAIU (Quantum Computing Community, AIU)</h3>
         <span class="act-date">Nov 2025 – Present</span>
         <p>Leading 40+ students in an organization ranked 1st in Africa and 2nd Worldwide in the Q-City Prize.</p>
+      </div>
+      <div class="act-card">
+        <i class="fas fa-microchip act-icon"></i>
+        <h3>Head of HR — AIU IEEE</h3>
+        <span class="act-date">Nov 2026 – Present</span>
+        <p>Leading 500+ students; managing events, hackathons, and talks.</p>
       </div>
       <div class="act-card">
         <i class="fas fa-users act-icon"></i>
