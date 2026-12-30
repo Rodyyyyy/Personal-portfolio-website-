@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
   revealEls.forEach(el => revealObserver.observe(el));
 
   /* ---- Role rotator typewriter ---- */
-  const roles = ['Machine Learning', 'Generative AI', 'Python & Data Science', 'Java Systems'];
+  const roles = ['Machine Learning', 'Generative AI', 'NLP', 'Python & Data Science', 'Java Systems'];
   const rotatorEl = document.getElementById('roleRotator');
   if (rotatorEl) {
     let roleIndex = 0, charIndex = 0, deleting = false;
